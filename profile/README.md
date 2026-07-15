@@ -36,7 +36,7 @@
 
 覆盖对话模型、翻译、语音合成、工具协议等场景：
 
-`Aitianhu2` `Apiairforce` `Azuretranslate` `Caiyuesbk` `Cerebras` `Cfplayground` `Chatmoe` `Chutes` `Cloudflare` `Codebuddy` `Coplan-Util` `Cursor` `Deepl` `Deepseek` `Edgetts` `Fncall-Util` `Googletranslate` `Gtts` `N1n` `Noobkeys` `Nvidia` `Ollama` `Openaifm` `Openrouter` `Perplexity` `Qwen` `Webui-Util` `Yandextranslate` `Zen`
+`Apiairforce` `Azuretranslate` `Caiyuesbk` `Cerebras` `Cfplayground` `Chatmoe` `Chutes` `Cloudflare` `Codebuddy` `Coplan-Util` `Cursor` `Deepl` `Deepseek` `Edgetts` `Fncall-Util` `Googletranslate` `Gtts` `N1n` `Noobkeys` `Nvidia` `Ollama` `Openaifm` `Openrouter` `Perplexity` `Qwen` `Webui-Util` `Yandextranslate` `Zen`
 
 每个适配器仓库遵循统一约定：`_manifest.json` + `plugin.py`（`create_plugin()` 工厂）+ `pyproject.toml` + `tests/`。
 
